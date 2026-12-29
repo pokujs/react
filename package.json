@@ -1,6 +1,6 @@
 {
   "name": "@pokujs/react",
-  "version": "1.5.2",
+  "version": "2.0.0",
   "private": false,
   "description": "React testing helpers and Poku plugin for DOM-backed component tests.",
   "type": "module",

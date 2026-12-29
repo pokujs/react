@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/pokujs/react/compare/react-v1.5.2...react-v2.0.0) (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* The adapter now requires Poku 4.6.0 or later.
+
+### Features
+
+* use DOM 2 for assertion formatting and polling ([#36](https://github.com/pokujs/react/issues/36)) ([dc7f91a](https://github.com/pokujs/react/commit/dc7f91a20090a7f2a236e23068dc89ef09fd3df1))
+
 ## [1.5.2](https://github.com/pokujs/react/compare/react-v1.5.1...react-v1.5.2) (2026-10-22)
 
 
