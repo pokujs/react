@@ -29,5 +29,5 @@ jobs:
       - name: 📦 Installing Dependencies
         run: npm ci
 
-      - name: 🤹🏻‍♀️ Building
-        run: npm run build
+      - name: Build and test the packed quickstart on React 18.2
+        run: bash tools/test-consumer.sh

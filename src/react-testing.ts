@@ -45,7 +45,13 @@ const getCreateRoot = (): typeof import('react-dom/client').createRoot => {
   return cachedCreateRoot;
 };
 
-const { act } = React;
+const act =
+  React.act ??
+  (
+    React as typeof React & {
+      unstable_act: typeof React.act;
+    }
+  ).unstable_act;
 
 export { act };
 

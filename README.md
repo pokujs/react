@@ -25,13 +25,16 @@ Enjoying **Poku**? [Give him a star to show your support](https://github.com/wel
 
 ### Install
 
+Start in a React project with `react` and `react-dom` installed. On Node.js,
+install `tsx` in the project root. The plugin loads it in both isolation modes.
+
 <table>
 <tr>
 <td width="225">
 
 ```bash
 # Node.js
-npm i -D @pokujs/react
+npm i -D poku tsx @pokujs/react
 ```
 
 </td>
@@ -80,6 +83,8 @@ npm i -D jsdom
 
 ### Enable the Plugin
 
+These examples use ES modules (`"type": "module"` in `package.json`).
+
 ```js
 // poku.config.js
 import { reactTestingPlugin } from '@pokujs/react/plugin';
@@ -100,6 +105,7 @@ export default defineConfig({
 // tests/my-component.test.tsx
 import { cleanup, render, screen } from '@pokujs/react';
 import { afterEach, assert, test } from 'poku';
+import React from 'react';
 
 afterEach(cleanup);
 
@@ -108,6 +114,9 @@ test('renders a heading', () => {
   assert.strictEqual(screen.getByRole('heading').textContent, 'Hello');
 });
 ```
+
+Run `npx poku tests`. If your TypeScript configuration already uses the
+automatic JSX runtime, you can omit the `React` import.
 
 ---
 
